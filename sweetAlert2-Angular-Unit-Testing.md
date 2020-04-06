@@ -1,5 +1,5 @@
 # Sweetalert2 Angular Unit Testing
-Writing unit testcases w.r.t sweetalert2 is as easy and handy task as as sweetalert2 model popups in angular.
+Writing unit testcases w.r.t sweetalert2 is as easy and handy task as sweetalert2 model popups in angular.
 
 ### Verify visibility of Popup
 ```
@@ -131,7 +131,7 @@ saveItem() {
     });
   }
 ```
-Swal.getTimer() - 
+Can be tested as below
 ```
 it('should call api to delete item on confirmation', (done) => {
     component.saveItem();
